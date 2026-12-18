@@ -82,6 +82,8 @@ I run Kubernetes and OpenShift platforms in production. For the last 3+ years I'
 </p>
  
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ojwow&theme=github-compact&hide_border=true&area=true" alt="Contribution activity"/>
-</p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ojwow/ojwow/output/github-snake-dark.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/ojwow/ojwow/output/github-snake.svg" />
+  </picture>
 </p>
