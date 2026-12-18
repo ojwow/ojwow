@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Francisco Javier 👋</h1>
+<h1 align="center">Hi, I'm Javier 👋</h1>
 <h3 align="center">Platform Engineer · Kubernetes & OpenShift in production</h3>
 
 <p align="center">
@@ -60,12 +60,11 @@ I run Kubernetes and OpenShift platforms in production. For the last 3+ years I'
 
 | Project | What it is |
 | --- | --- |
-| [eck-kind-lab](https://github.com/YOUR_USERNAME/eck-kind-lab) | Elastic Cloud on Kubernetes (ECK) on a local kind cluster: Elasticsearch + Kibana with Helm, then breaking it on purpose (pod loss, yellow health, scaling to 3 nodes, rolling upgrade). |
+| [eck-kind-lab](https://github.com/ojwow/eck-kind-lab) | Elastic Cloud on Kubernetes (ECK) on a local kind cluster: Elasticsearch + Kibana with Helm, then breaking it on purpose (pod loss, yellow health, scaling to 3 nodes, rolling upgrade). |
 
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true" alt="GitHub stats" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true" alt="Top languages" height="150"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=ojwow&show_icons=true&hide_border=true" alt="GitHub stats" height="150"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ojwow&layout=compact&hide_border=true" alt="Top languages" height="150"/>
 </p>
-# ojwow
