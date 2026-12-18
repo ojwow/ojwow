@@ -60,7 +60,7 @@ I run Kubernetes and OpenShift platforms in production. For the last 3+ years I'
 
 | Project | What it is |
 | --- | --- |
-| [ECK-K8S](https://github.com/ojwow/eck-kind-lab) | Elastic Cloud on Kubernetes (ECK) on a local kind cluster: Elasticsearch + Kibana with Helm, then breaking it on purpose (pod loss, yellow health, scaling to 3 nodes, rolling upgrade). |
+| [ECK](https://github.com/ojwow/eck-kind-lab) | Elastic Cloud on Kubernetes (ECK) on a local kind cluster: Elasticsearch + Kibana with Helm, then breaking it on purpose (pod loss, yellow health, scaling to 3 nodes, rolling upgrade). |
 
 ---
 
