@@ -78,6 +78,10 @@ I run Kubernetes and OpenShift platforms in production. For the last 3+ years I'
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ojwow&show_icons=true&hide_border=true" alt="GitHub stats" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ojwow&layout=compact&hide_border=true" alt="Top languages" height="150"/>
+  <img src="https://streak-stats.demolab.com/?user=ojwow&theme=dark&hide_border=true" alt="GitHub streak"/>
+</p>
+ 
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ojwow&theme=github-compact&hide_border=true&area=true" alt="Contribution activity"/>
+</p>
 </p>
