@@ -71,9 +71,10 @@ I run Kubernetes and OpenShift platforms in production. For the last 3+ years I'
 ### Personal projects
  
 | Project | What it is |
-| --- | --- |
-| 🎮 Vínculo – Pet Journal | A pet journal addon for World of Warcraft, written in Lua (WoW API, SavedVariables). Because I like building things for the games I play. |
-| 🔒 ??? | Secret project. Coming soon 👀 |
+|---|---|
+| 🩸 [**Venule**](https://github.com/ojwow/venule) | A fast, read-only Kubernetes desktop viewer for Linux, written in [Blood](https://github.com/anomalyco/blood). Workload map, merged logs and replica history without Prometheus, using half the memory of Headlamp in my tests. Because waiting for the map to load got old. |
+| 🎮 [**Vínculo – Pet Journal**](https://github.com/ojwow/Vinculo) | A pet journal addon for World of Warcraft, written in Lua (WoW API, SavedVariables). Because I like building things for the games I play. |
+| 🔒 **???** | Secret project. Coming soon 👀 | 
  
 ---
 
