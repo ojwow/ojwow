@@ -83,7 +83,7 @@ I run Kubernetes and OpenShift platforms in production. For the last 3+ years I'
 </p>
  
 <p align="center">
-  <a href="https://leetcode.com/u/ojwow/">
-    <img src="https://leetcard.jacoblin.cool/ojwow?theme=dark&font=Inter&ext=heatmap" alt="LeetCode stats"/>
+  <a href="https://leetcode.com/u/ojofumeta/">
+    <img src="https://leetcard.jacoblin.cool/ojofumeta?theme=dark&font=Inter&ext=heatmap" alt="LeetCode stats"/>
   </a>
 </p>
