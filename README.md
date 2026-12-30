@@ -67,6 +67,7 @@ I run Kubernetes and OpenShift platforms in production. For the last 3+ years I'
 | Project | What it is |
 | --- | --- |
 | [ECK](https://github.com/ojwow/eck-kind-lab) | Elastic Cloud on Kubernetes (ECK) on a local kind cluster: Elasticsearch + Kibana with Helm, then breaking it on purpose (pod loss, yellow health, scaling to 3 nodes, rolling upgrade). |
+| [k8s-monstruo](https://github.com/ojwow/k8s-monstruo) | Multi-node kind cluster managed with Argo CD (app-of-apps), Istio with Gateway API, and a 3-node Elasticsearch with zone awareness. Built phase by phase. |
  
 ### Personal projects
  
