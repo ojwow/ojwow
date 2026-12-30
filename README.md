@@ -83,8 +83,7 @@ I run Kubernetes and OpenShift platforms in production. For the last 3+ years I'
 </p>
  
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ojwow/ojwow/output/github-snake-dark.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/ojwow/ojwow/output/github-snake.svg" />
-  </picture>
+  <a href="https://leetcode.com/u/ojwow/">
+    <img src="https://leetcard.jacoblin.cool/ojwow?theme=dark&font=Inter&ext=heatmap" alt="LeetCode stats"/>
+  </a>
 </p>
